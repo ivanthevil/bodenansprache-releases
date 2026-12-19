@@ -1,10 +1,10 @@
 {
-  "notes": "Update 0.1.262 / Mobile 0.5.32: GeoDIN-Export jetzt wahlweise im SEP1- (SSGKRZV1) oder SEP3-Standard (ABDBSEP3); +RAMME-Speicher-Race-Condition behoben (keine überschriebenen Rammsondierungen mehr) & Datenrettung direkt in den Einstellungen repariert; NIIMBOT-Seriendruck über 4 Etiketten stabilisiert (Android BLE & Windows seriell inkl. automatischer Wiederaufnahme); neuer Bereich „Projektdaten-Speicherort“ in den Einstellungen zum Durchsuchen, Öffnen im Explorer und direkten Wiederherstellen/Öffnen in bOden.",
-  "url": "https://github.com/ivanthevil/bodenansprache-releases/releases/download/v0.1.262/bOden_0.1.262_Patch.zip",
-  "version": "0.1.262",
+  "notes": "Update 0.1.263 / Mobile 0.5.33: Neue Funktion ETIKETTEN unter FELD (freie Etiketten-Projekte speichern, wiederverwenden und einzeln oder gesammelt per COM-Port/Bluetooth/PDF drucken); rechtes +/- Menü für TABERG-Logo (oder eigenes Logo), Projektnummer (mit bOden-Projektauswahl), Punktname (gefiltert nach Projekt), Datum, Tiefe (Scroller & Numpad inkl. Bereich/ET), automatische Nummerierung ab Startwert und speicherbare Beschreibungs-Vorauswahl; vergrößertes Auto-Layout (Projektnummer + Nr.-Kästchen in einer Zeile, bündige Projekt:/Punkt:/Tiefe:-Spalte); Tablet-Stylus-Handschrift-zu-Text in jedem Feld außer Logo (Windows: offline Microsoft-Handschrifterkennung - Deutsch; Android: lokaler OCR-Fallback).",
+  "url": "https://github.com/ivanthevil/bodenansprache-releases/releases/download/v0.1.263/bOden_0.1.263_Patch.zip",
+  "version": "0.1.263",
   "updateType": "patch",
   "baseVersion": "0.1.185",
-  "installerUrl": "https://github.com/ivanthevil/bodenansprache-releases/releases/download/v0.1.262/bOden-Patch-Installer-0.1.262.exe",
+  "installerUrl": "https://github.com/ivanthevil/bodenansprache-releases/releases/download/v0.1.263/bOden-Patch-Installer-0.1.263.exe",
   "fullUrl": "https://github.com/ivanthevil/bodenansprache-releases/releases/download/v0.1.197/bOden_0.1.197_Portable.exe",
   "fullInstallerUrl": "https://github.com/ivanthevil/bodenansprache-releases/releases/download/v0.1.158/bOden-Setup-0.1.158.exe"
 }
